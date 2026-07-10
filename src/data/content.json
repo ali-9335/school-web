@@ -1,0 +1,493 @@
+{
+  "achievements": [
+    {
+      "value": "20+",
+      "label": "Years of excellence"
+    },
+    {
+      "value": "100%",
+      "label": "Board pass rate"
+    },
+    {
+      "value": "2,400+",
+      "label": "Happy students"
+    },
+    {
+      "value": "98%",
+      "label": "Parent satisfaction"
+    }
+  ],
+  "admissionDates": [
+    {
+      "label": "Applications Open",
+      "value": "1 November"
+    },
+    {
+      "label": "Campus Tours",
+      "value": "Nov – Feb (by appointment)"
+    },
+    {
+      "label": "Assessments Begin",
+      "value": "December"
+    },
+    {
+      "label": "Session Begins",
+      "value": "Early April"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "step": "01",
+      "title": "Enquire on WhatsApp",
+      "description": "Message us with your child's grade and preferred session. Our admissions team replies within hours."
+    },
+    {
+      "step": "02",
+      "title": "Campus Visit & Tour",
+      "description": "Visit our campus, meet faculty and experience our classrooms, labs and sports facilities first-hand."
+    },
+    {
+      "step": "03",
+      "title": "Interaction & Assessment",
+      "description": "A friendly, age-appropriate interaction helps us understand your child's strengths and needs."
+    },
+    {
+      "step": "04",
+      "title": "Offer & Enrolment",
+      "description": "On selection, complete the documentation and fee formalities to confirm your child's seat."
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "foundation",
+      "label": "Foundation (I–V)",
+      "blurb": "A balanced, activity-rich foundation that builds language, numeracy and a lifelong love for learning.",
+      "subjects": [
+        {
+          "name": "English & Communication",
+          "description": "Phonics, reading fluency and expression",
+          "tag": "Core"
+        },
+        {
+          "name": "Mathematics",
+          "description": "Concept-first, manipulative-based numeracy"
+        },
+        {
+          "name": "Environmental Studies",
+          "description": "Exploring the world through inquiry"
+        },
+        {
+          "name": "Hindi / Marathi",
+          "description": "Strong second & third-language skills"
+        },
+        {
+          "name": "Art, Music & Dance",
+          "description": "Daily creative expression",
+          "tag": "Enrichment"
+        },
+        {
+          "name": "Physical Education",
+          "description": "Movement, games and wellness"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "label": "Middle (VI–VIII)",
+      "blurb": "Deeper conceptual learning across the sciences, humanities and technology with hands-on labs and projects.",
+      "subjects": [
+        {
+          "name": "Sciences (Phy · Chem · Bio)",
+          "description": "Lab-based experiments and inquiry",
+          "tag": "Core"
+        },
+        {
+          "name": "Mathematics",
+          "description": "Reasoning, problem-solving and applications"
+        },
+        {
+          "name": "Social Sciences",
+          "description": "History, geography and civics"
+        },
+        {
+          "name": "Computer Science & Robotics",
+          "description": "Coding, AI basics and tinkering",
+          "tag": "STEAM"
+        },
+        {
+          "name": "Languages",
+          "description": "English, Hindi and an elective language"
+        },
+        {
+          "name": "Visual & Performing Arts",
+          "description": "Studio art, theatre and music"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "label": "Science (XI–XII)",
+      "blurb": "Rigorous PCM / PCB pathways with integrated coaching for JEE, NEET and CUET alongside the CBSE board.",
+      "subjects": [
+        {
+          "name": "Physics",
+          "description": "Conceptual depth with applied lab work",
+          "tag": "Core"
+        },
+        {
+          "name": "Chemistry",
+          "description": "Organic, inorganic & physical chemistry"
+        },
+        {
+          "name": "Mathematics",
+          "description": "For engineering & analytics aspirants"
+        },
+        {
+          "name": "Biology",
+          "description": "For medical & life-science aspirants"
+        },
+        {
+          "name": "Computer Science",
+          "description": "Python, data structures & projects",
+          "tag": "Elective"
+        },
+        {
+          "name": "Physical Education",
+          "description": "Wellness and sports science"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "Commerce (XI–XII)",
+      "blurb": "A future-ready commerce stream blending finance, economics and entrepreneurship with CUET preparation.",
+      "subjects": [
+        {
+          "name": "Accountancy",
+          "description": "Financial accounting fundamentals",
+          "tag": "Core"
+        },
+        {
+          "name": "Business Studies",
+          "description": "Management, marketing & enterprise"
+        },
+        {
+          "name": "Economics",
+          "description": "Micro, macro and the Indian economy"
+        },
+        {
+          "name": "Mathematics / Applied Maths",
+          "description": "Quantitative reasoning for commerce"
+        },
+        {
+          "name": "Entrepreneurship",
+          "description": "Startup thinking and business plans",
+          "tag": "Elective"
+        },
+        {
+          "name": "Informatics Practices",
+          "description": "Data handling and Python"
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "label": "Humanities (XI–XII)",
+      "blurb": "A vibrant humanities stream for thinkers, writers and changemakers, with strong liberal-arts grounding.",
+      "subjects": [
+        {
+          "name": "History",
+          "description": "Ideas, civilisations and the modern world",
+          "tag": "Core"
+        },
+        {
+          "name": "Political Science",
+          "description": "Governance, rights and global affairs"
+        },
+        {
+          "name": "Geography",
+          "description": "People, environment and spatial thinking"
+        },
+        {
+          "name": "Psychology",
+          "description": "Mind, behaviour and well-being",
+          "tag": "Elective"
+        },
+        {
+          "name": "Economics",
+          "description": "Society through an economic lens"
+        },
+        {
+          "name": "Fine Arts / Languages",
+          "description": "Studio art and advanced languages"
+        }
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "icon": "BookOpen",
+      "title": "Library & Resource Centre",
+      "description": "30,000+ titles, digital archives and quiet reading zones that fuel a love for books."
+    },
+    {
+      "icon": "FlaskConical",
+      "title": "Science & Robotics Labs",
+      "description": "Fully-equipped Physics, Chemistry, Biology and Atal Tinkering labs for hands-on discovery."
+    },
+    {
+      "icon": "Monitor",
+      "title": "Smart Classrooms",
+      "description": "Every classroom is air-conditioned and equipped with interactive digital boards."
+    },
+    {
+      "icon": "Dumbbell",
+      "title": "Sports Complex",
+      "description": "Football & cricket grounds, basketball courts, a swimming pool and indoor games."
+    },
+    {
+      "icon": "Palette",
+      "title": "Arts & Music Studios",
+      "description": "Dedicated studios for visual arts, dance, theatre and instrumental music."
+    },
+    {
+      "icon": "Bus",
+      "title": "Safe Transport",
+      "description": "A GPS-enabled, attendant-supervised bus fleet covering the entire city."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the admission process and when can I apply?",
+      "answer": "Applications open every November for the session beginning in April. The simplest way to start is to message us on WhatsApp — our team will guide you through the campus visit, a friendly interaction/assessment and the final enrolment, step by step."
+    },
+    {
+      "question": "Which board and curriculum does the school follow?",
+      "answer": "We are a CBSE-affiliated school offering classes from Nursery to Grade 12, with Science, Commerce and Humanities streams in senior secondary. Our teaching is activity-based and concept-first, blending the CBSE framework with STEAM, coding and the arts."
+    },
+    {
+      "question": "What are the school timings and is transport available?",
+      "answer": "School runs Monday to Friday, 8:00 AM to 2:30 PM, with activity sessions on Saturday mornings. We operate a GPS-enabled, attendant-supervised bus fleet covering the entire city — share your locality on WhatsApp to check route availability."
+    },
+    {
+      "question": "How can I get the fee structure and prospectus?",
+      "answer": "Send us a quick WhatsApp message and we'll share the latest prospectus and grade-wise fee structure right away. You're also welcome to collect them in person during a campus visit."
+    },
+    {
+      "question": "What is the student-teacher ratio and how is safety ensured?",
+      "answer": "We maintain a 15:1 student-teacher ratio so every child gets individual attention. The campus is fully CCTV-monitored with secure access, trained counsellors, a medical room and verified, supervised transport staff."
+    },
+    {
+      "question": "Do you offer scholarships or sibling benefits?",
+      "answer": "Yes. We offer merit-based scholarships for outstanding students and concessions for siblings. Message our admissions team on WhatsApp to learn about current eligibility and how to apply."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1000&q=70",
+      "alt": "Students walking across the green school campus",
+      "span": "lg:row-span-2",
+      "category": "Campus"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=70",
+      "alt": "Young learners engaged in a primary classroom",
+      "category": "Classrooms"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70",
+      "alt": "Students conducting a science experiment",
+      "category": "Activities"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1000&q=70",
+      "alt": "Child learning with colourful building blocks",
+      "span": "lg:col-span-2",
+      "category": "Classrooms"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=800&q=70",
+      "alt": "Students reading in the school library",
+      "category": "Activities"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1597392582469-a697322d5c16?auto=format&fit=crop&w=800&q=70",
+      "alt": "Children playing sports on the field",
+      "category": "Sports"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1597392582469-a697322d5c16?auto=format&fit=crop&w=800&q=70",
+      "alt": "Senior students collaborating on campus",
+      "category": "Campus"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=800&q=70",
+      "alt": "Graduates celebrating at convocation",
+      "span": "lg:row-span-2",
+      "category": "Activities"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=70",
+      "alt": "The well-stocked school library",
+      "category": "Campus"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1567168544813-cc03465b4fa8?auto=format&fit=crop&w=800&q=70",
+      "alt": "Students creating art in the studio",
+      "category": "Activities"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=70",
+      "alt": "An engaged lecture hall of students",
+      "span": "lg:col-span-2",
+      "category": "Classrooms"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=70",
+      "alt": "Students working together on laptops",
+      "category": "Classrooms"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "GraduationCap",
+      "title": "Academic Excellence",
+      "description": "Consistent 100% board pass rate with students placed in top national universities and global institutions."
+    },
+    {
+      "icon": "Users",
+      "title": "Expert, Caring Faculty",
+      "description": "A 15:1 student-teacher ratio means every child is known, mentored and challenged to reach their potential."
+    },
+    {
+      "icon": "FlaskConical",
+      "title": "Future-Ready Learning",
+      "description": "Smart classrooms, science and robotics labs, coding and AI prepare students for tomorrow's world."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Safe & Nurturing",
+      "description": "GPS-tracked transport, CCTV-monitored campus and trained counsellors keep every child secure and supported."
+    }
+  ],
+  "principal": {
+    "name": "Dr. Meera Krishnan",
+    "role": "Principal & Director of Academics",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=70",
+    "bio": "With over 25 years in school leadership across India and Singapore, Dr. Krishnan champions a balance of academic rigour and emotional well-being. Under her guidance, Nalanda has grown into a school where children are confident, kind and ready to lead.",
+    "quote": "We don't just prepare children for exams — we prepare them for life. Curiosity, character and courage are the real report cards.",
+    "stats": [
+      {
+        "value": "25+",
+        "label": "Years in education"
+      },
+      {
+        "value": "180+",
+        "label": "Faculty members"
+      },
+      {
+        "value": "15:1",
+        "label": "Student-teacher ratio"
+      }
+    ]
+  },
+  "programs": [
+    {
+      "id": "pre-primary",
+      "name": "Pre-Primary",
+      "ageRange": "Nursery – UKG · Age 3–5",
+      "description": "A joyful, play-based foundation where curiosity is sparked through stories, music, movement and hands-on discovery in safe, vibrant classrooms.",
+      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1200&q=70",
+      "highlights": [
+        "Play-based learning",
+        "Phonics & numeracy",
+        "Motor-skill labs"
+      ],
+      "badge": "Early Years"
+    },
+    {
+      "id": "primary",
+      "name": "Primary School",
+      "ageRange": "Grade 1 – 5 · Age 6–10",
+      "description": "Strong literacy, numeracy and inquiry skills come alive through activity-led lessons, reading clubs and project work that build confident young learners.",
+      "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=70",
+      "highlights": [
+        "Activity-based CBSE",
+        "Reading programme",
+        "STEAM projects"
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle School",
+      "ageRange": "Grade 6 – 8 · Age 11–13",
+      "description": "Students think critically and explore deeply across sciences, languages, coding and the arts, supported by mentoring and real-world problem solving.",
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=70",
+      "highlights": [
+        "Coding & robotics",
+        "Lab-based science",
+        "Debate & MUN"
+      ]
+    },
+    {
+      "id": "senior",
+      "name": "Senior Secondary",
+      "ageRange": "Grade 9 – 12 · Age 14–18",
+      "description": "Science, Commerce and Humanities streams with expert faculty, career counselling and rigorous board and competitive-exam preparation for top universities.",
+      "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=70",
+      "highlights": [
+        "Science · Commerce · Humanities",
+        "Career counselling",
+        "Board excellence"
+      ],
+      "badge": "Grades 9–12"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Anjali Deshpande",
+      "role": "Parent, Grade 4",
+      "rating": 5,
+      "quote": "The teachers genuinely know my daughter — her strengths, her worries, everything. She runs into school every morning. That tells you all you need to know.",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70"
+    },
+    {
+      "name": "Rahul Verma",
+      "role": "Parent, Grade 9",
+      "rating": 5,
+      "quote": "We moved cities and were nervous about the change. Nalanda's faculty made the transition seamless and my son's confidence has grown enormously.",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70"
+    },
+    {
+      "name": "Sneha Iyer",
+      "role": "Alumna, Batch of 2021",
+      "rating": 5,
+      "quote": "The career counselling and board prep were outstanding. I'm now at a top engineering college and still carry the values Nalanda taught me.",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=70"
+    },
+    {
+      "name": "Imran Shaikh",
+      "role": "Parent, Grade 2 & 6",
+      "rating": 5,
+      "quote": "Both my children study here. Safe transport, real communication from teachers and a campus that feels like a second home. Highly recommended.",
+      "avatar": "https://images.unsplash.com/photo-1633332755192-727a05c4013d?auto=format&fit=crop&w=200&q=70"
+    }
+  ],
+  "values": [
+    {
+      "icon": "Sprout",
+      "title": "Holistic Growth",
+      "text": "We nurture the head, heart and hands — academics, character, creativity and physical well-being together."
+    },
+    {
+      "icon": "Compass",
+      "title": "Values & Integrity",
+      "text": "Honesty, empathy and respect are woven into everyday school life, not taught as an afterthought."
+    },
+    {
+      "icon": "Lightbulb",
+      "title": "Curiosity & Innovation",
+      "text": "Questions are celebrated. We give children the freedom to explore, experiment, fail safely and try again."
+    }
+  ]
+}

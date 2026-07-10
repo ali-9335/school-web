@@ -1,0 +1,17 @@
+{
+  "title": "Nalanda International School — Content Editor",
+  "files": [
+    {
+      "id": "site",
+      "filename": "site.json",
+      "label": "Site & Contact",
+      "description": "Business name, phone, WhatsApp, address, hours, navigation and SEO."
+    },
+    {
+      "id": "content",
+      "filename": "content.json",
+      "label": "Page Content",
+      "description": "Services, testimonials, FAQs, gallery items and other page sections."
+    }
+  ]
+}
